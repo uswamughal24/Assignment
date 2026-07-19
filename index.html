@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Uswa — Portfolio</title>
+<meta name="description" content="Uswa's personal portfolio — a first project built while learning Python and Generative AI." />
+
+<!-- Fonts: Ethnocentric for headings (bold, geometric display face),
+     Plus Jakarta Sans for body text, JetBrains Mono for the code/terminal bits -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.cdnfonts.com/css/ethnocentric" rel="stylesheet" />
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="logo">uswa<span class="dot">.</span></a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li class="nav-social">
+        <a href="https://github.com/uswamughal24" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.7.5.7 5.6.7 12c0 5.1 3.3 9.4 7.9 11 .6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2.9-.3 2-.4 3-.4s2.1.1 3 .4c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6 4.6-1.6 7.9-5.9 7.9-11C23.3 5.6 18.3.5 12 .5Z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/uswa-mughal-98a943419/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M4.98 3.5C4.98 4.9 3.87 6 2.5 6S0 4.9 0 3.5 1.12 1 2.5 1s2.48 1.1 2.48 2.5ZM.5 8.25h4V23h-4V8.25ZM8.5 8.25h3.83v2.01h.05c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.14V23h-4v-6.9c0-1.65-.03-3.77-2.3-3.77-2.3 0-2.66 1.8-2.66 3.65V23h-4V8.25Z"/></svg>
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="home">
+  <div class="hero-inner">
+
+    <div class="hero-text reveal">
+      <p class="eyebrow">🎀 first commit, be nice</p>
+      <h1>Hi, I'm <em>Uswa</em>.<br />I build things for the web.</h1>
+      <p class="hero-sub">
+        This is my first real project — a portfolio to show what I'm learning
+        (right now: Python and Generative AI) and what I build along the way.
+        Still very much a work in progress, which is kind of the point.
+      </p>
+      <div class="hero-actions">
+        <a href="https://github.com/uswamughal24" target="_blank" rel="noopener" class="btn btn-primary">View my GitHub</a>
+        <a href="https://www.linkedin.com/in/uswa-mughal-98a943419/" target="_blank" rel="noopener" class="btn btn-ghost">Connect on LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="terminal">
+        <div class="terminal-bar">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot pink"></span>
+          <span class="terminal-title">uswa.py</span>
+        </div>
+        <pre class="terminal-body"><code id="typedCode"></code><span class="cursor">▌</span></pre>
+      </div>
+    </div>
+
+  </div>
+
+  <a href="#about" class="scroll-hint" aria-label="Scroll down">
+    <span></span>
+  </a>
+</header>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="section">
+  <div class="section-inner about-grid">
+
+    <div class="about-visual reveal">
+      <!-- Swap the src below for a different photo any time -->
+      <div class="avatar-block">
+        <img src="https://cdn.pixabay.com/photo/2017/05/17/20/37/fairy-tale-2321777_640.jpg" alt="Uswa" class="avatar-photo" />
+        <span class="avatar-crown">👑</span>
+      </div>
+    </div>
+
+    <div class="about-text reveal">
+      <p class="section-label">About</p>
+      <h2>A quick introduction</h2>
+      <p>
+        I'm Uswa, and I'm just getting started with code.
+        <!-- Replace this paragraph with a couple of sentences about yourself:
+             what you're studying, what got you interested in Python and Gen AI,
+             and what kind of things you like building. -->
+        This portfolio itself is my first project — built to practice HTML,
+        CSS, and a little JavaScript, while I keep learning Python and
+        Generative AI on the side.
+      </p>
+      <ul class="fact-chips">
+        <li>🎓 Student</li>
+        <li>🌱 Learning Python &amp; Gen AI</li>
+        <li>☕ Fuelled by chai</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="section section-alt">
+  <div class="section-inner">
+    <p class="section-label">Skills</p>
+    <h2>What I'm working with</h2>
+
+    <div class="skills-grid">
+      <div class="skill-group reveal">
+        <h3>Languages</h3>
+        <div class="chip-row">
+          <span class="key-chip">HTML</span>
+          <span class="key-chip">CSS</span>
+          <span class="key-chip">JavaScript</span>
+          <!-- Add more languages here as you learn them -->
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <h3>Tools &amp; Platforms</h3>
+        <div class="chip-row">
+          <span class="key-chip">Git</span>
+          <span class="key-chip">VS Code</span>
+          <span class="key-chip">GitHub</span>
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <h3>Currently Learning</h3>
+        <div class="chip-row">
+          <span class="key-chip key-chip-accent">Python</span>
+          <span class="key-chip key-chip-accent">Generative AI</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-inner">
+    <p class="footer-line">Built with a lot of console.logs — © 2026 Uswa</p>
+    <div class="footer-social">
+      <a href="https://github.com/uswamughal24" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/uswa-mughal-98a943419/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
